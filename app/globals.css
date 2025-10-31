@@ -1,0 +1,65 @@
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: radial-gradient(120% 120% at 50% 0%, #111 0%, #070707 50%, #020202 100%);
+  color: #f2f2f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+h1 {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0;
+  font-size: clamp(1.5rem, 2vw + 1rem, 2.5rem);
+}
+
+p {
+  margin: 0.5rem 0 0;
+  text-align: center;
+  color: #b3b3b3;
+  max-width: 60ch;
+}
+
+.scene-container {
+  width: min(1200px, 90vw);
+  aspect-ratio: 16 / 10;
+  border-radius: 24px;
+  background: radial-gradient(circle at 50% 30%, rgba(80, 180, 255, 0.2), rgba(10, 20, 30, 0.9));
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+  position: relative;
+}
+
+.hud {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  justify-content: space-between;
+}
+
+.hud-top {
+  align-self: center;
+}
+
+.hud-bottom {
+  align-self: flex-end;
+  text-align: right;
+  font-size: 0.875rem;
+  color: rgba(226, 240, 255, 0.7);
+}
